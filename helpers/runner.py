@@ -398,8 +398,8 @@ async def fire_heartbeat(
             cfg,
             target_value=target_value,
             reason="blank HEARTBEAT.md",
+            record=True,
         )
-        # unreachable
 
     if not isinstance(prompt, str) or not prompt.strip():
         return _build_skip_result(

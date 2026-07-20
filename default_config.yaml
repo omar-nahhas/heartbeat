@@ -1,4 +1,4 @@
-enabled: true
+enabled: false
 every: "30m"
 prompt: >
   Read HEARTBEAT.md if it exists in the active workspace or project and follow it

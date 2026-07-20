@@ -1,7 +1,7 @@
 name: heartbeat
 title: Heartbeat
 description: Scheduled autonomous check-ins with manual wake controls, recent run history, and alert routing.
-version: 1.0.0
+version: 1.0.0-a0.1
 settings_sections:
   - agent
 per_project_config: false
